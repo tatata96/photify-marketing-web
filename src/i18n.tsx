@@ -5,6 +5,20 @@ export type Lang = 'en' | 'tr'
 type Dict = Record<string, string>
 
 const en: Dict = {
+  // Feedback
+  'feedback.title': 'What would you like to see next?',
+  'feedback.sub': 'Pick the features you want in Photify, or tell us your own idea.',
+  'feedback.comment': 'Comment (optional)',
+  'feedback.loading': 'Loading options…',
+  'feedback.retry': 'Try again',
+  'feedback.submit': 'Send feedback',
+  'feedback.success.title': 'Thank you!',
+  'feedback.success.text': 'Your feedback has been received.',
+  'feedback.error.load': 'We couldn’t load the options.',
+  'feedback.error.stale': 'The options have changed. Please check your selection and send again.',
+  'feedback.error.rateLimited': 'Thanks, we’ve already got your feedback. Try again later.',
+  'feedback.error.submit': 'Something went wrong. Please try again.',
+
   // Navbar
   'nav.howItWorks': 'How It Works',
   'nav.solutions': 'Solutions',
@@ -230,6 +244,20 @@ const en: Dict = {
 }
 
 const tr: Dict = {
+  // Feedback
+  'feedback.title': 'Sırada ne görmek istersiniz?',
+  'feedback.sub': 'Photify’da görmek istediğiniz özellikleri seçin veya kendi fikrinizi yazın.',
+  'feedback.comment': 'Yorum (isteğe bağlı)',
+  'feedback.loading': 'Seçenekler yükleniyor…',
+  'feedback.retry': 'Tekrar dene',
+  'feedback.submit': 'Gönder',
+  'feedback.success.title': 'Teşekkürler!',
+  'feedback.success.text': 'Geri bildiriminiz alındı.',
+  'feedback.error.load': 'Seçenekler yüklenemedi.',
+  'feedback.error.stale': 'Seçenekler değişti. Lütfen seçiminizi kontrol edip tekrar gönderin.',
+  'feedback.error.rateLimited': 'Teşekkürler, geri bildiriminizi zaten aldık. Daha sonra tekrar deneyin.',
+  'feedback.error.submit': 'Bir şeyler ters gitti. Lütfen tekrar deneyin.',
+
   // Navbar
   'nav.howItWorks': 'Nasıl Çalışır',
   'nav.solutions': 'Çözümler',

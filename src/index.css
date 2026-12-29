@@ -2086,6 +2086,23 @@ button { cursor: pointer; border: none; font-family: var(--font-body); }
   line-height: 1.5;
 }
 
+/* Feedback page */
+.feedback-card {
+  width: min(100%, 640px);
+  margin: 0 auto;
+}
+.feedback-card .start-success-icon {
+  font-size: 2rem;
+}
+.feedback-load-error {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 0;
+}
+
 /* Honeypot — must be visually hidden but still focusable in the DOM for bots. */
 .start-honeypot {
   position: absolute !important;
